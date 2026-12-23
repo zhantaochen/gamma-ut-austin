@@ -3,6 +3,12 @@
 
 const newsData = [
     {
+        date: "December 23, 2026",
+        title: "New preprint released!",
+        content: "<strong>Ab initio learning of electronic ground states and responses</strong> <a href='https://arxiv.org/abs/2612.34181v1' target='_blank' rel='noopener noreferrer'>(arXiv:2612.34181)</a> introduces Implicit Neural Electronic Structure (INES), a framework that learns electronic ground states and first-order responses directly from the governing variational and perturbative equations, without DFT- or DFPT-generated labels. Congratulations to Tianyu (Tyler), Roy, Tong, and Zhantao!",
+        isRecent: true
+    },
+    {
         date: "November 5, 2026",
         title: "New preprint released!",
         content: "<strong>Learning materials spectra across modalities and scales with structure-conditioned neural fields</strong> <a href='https://arxiv.org/abs/2611.01417v1' target='_blank' rel='noopener noreferrer'>(arXiv:2611.01417)</a> presents a neural-field framework that learns continuous spectroscopic response functions directly from atomic structures, from one-dimensional densities of states to multidimensional scattering functions. Congratulations to Tianyu (Tyler), Roy, and Zhantao!",
